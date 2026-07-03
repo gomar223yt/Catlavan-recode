@@ -1,0 +1,242 @@
+package sg;
+
+import java.util.function.Function;
+
+public class 诶ш implements Function {
+   бВ placeSound;
+   бВ stepSound;
+   float volume;
+   бВ hitSound;
+   бВ breakSound;
+   float pitch;
+   бВ fallSound;
+   诶ш WOOD;
+   诶ш GROUND;
+   诶ш PLANT;
+   诶ш LILY_PADS;
+   诶ш STONE;
+   诶ш METAL;
+   诶ш GLASS;
+   诶ш CLOTH;
+   诶ш SAND;
+   诶ш SNOW;
+   诶ш LADDER;
+   诶ш ANVIL;
+   诶ш SLIME;
+   诶ш HONEY;
+   诶ш WET_GRASS;
+   诶ш CORAL;
+   诶ш BAMBOO;
+   诶ш BAMBOO_SAPLING;
+   诶ш SCAFFOLDING;
+   诶ш SWEET_BERRY_BUSH;
+   诶ш CROP;
+   诶ш STEM;
+   诶ш VINE;
+   诶ш NETHER_WART;
+   诶ш LANTERN;
+   诶ш HYPHAE;
+   诶ш NYLIUM;
+   诶ш FUNGUS;
+   诶ш ROOT;
+   诶ш SHROOMLIGHT;
+   诶ш NETHER_VINE;
+   诶ш NETHER_VINE_LOWER_PITCH;
+   诶ш SOUL_SAND;
+   诶ш SOUL_SOIL;
+   诶ш BASALT;
+   诶ш WART;
+   诶ш NETHERRACK;
+   诶ш NETHER_BRICK;
+   诶ш NETHER_SPROUT;
+   诶ш NETHER_ORE;
+   诶ш BONE;
+   诶ш NETHERITE;
+   诶ш ANCIENT_DEBRIS;
+   诶ш LODESTONE;
+   诶ш CHAIN;
+   诶ш NETHER_GOLD;
+   诶ш GILDED_BLACKSTONE;
+
+   public бВ getPlaceSound() {
+      return this.placeSound;
+   }
+
+   public бВ getStepSound() {
+      return this.stepSound;
+   }
+
+   public float getVolume() {
+      return this.volume;
+   }
+
+   public бВ getHitSound() {
+      return this.hitSound;
+   }
+
+   public бВ getBreakSound() {
+      return this.breakSound;
+   }
+
+   public float getPitch() {
+      return this.pitch;
+   }
+
+   public бВ getFallSound() {
+      return this.fallSound;
+   }
+
+   public 诶ш(float var1, float var2, бВ var3, бВ var4, бВ var5, бВ var6, бВ var7) {
+      this.volume = var1;
+      this.pitch = var2;
+      this.breakSound = var3;
+      this.stepSound = var4;
+      this.placeSound = var5;
+      this.hitSound = var6;
+      this.fallSound = var7;
+   }
+
+   public static void В3() {
+      WOOD = new 诶ш(1.0F, 1.0F, фы.BLOCK_WOOD_BREAK, фы.BLOCK_WOOD_STEP, фы.BLOCK_WOOD_PLACE, фы.BLOCK_WOOD_HIT, фы.BLOCK_WOOD_FALL);
+      GROUND = new 诶ш(1.0F, 1.0F, фы.BLOCK_GRAVEL_BREAK, фы.BLOCK_GRAVEL_STEP, фы.BLOCK_GRAVEL_PLACE, фы.BLOCK_GRAVEL_HIT, фы.BLOCK_GRAVEL_FALL);
+      PLANT = new 诶ш(1.0F, 1.0F, фы.BLOCK_GRASS_BREAK, фы.BLOCK_GRASS_STEP, фы.BLOCK_GRASS_PLACE, фы.BLOCK_GRASS_HIT, фы.BLOCK_GRASS_FALL);
+      LILY_PADS = new 诶ш(1.0F, 1.0F, фы.BLOCK_GRASS_BREAK, фы.BLOCK_GRASS_STEP, фы.BLOCK_LILY_PAD_PLACE, фы.BLOCK_GRASS_HIT, фы.BLOCK_GRASS_FALL);
+      STONE = new 诶ш(1.0F, 1.0F, фы.BLOCK_STONE_BREAK, фы.BLOCK_STONE_STEP, фы.BLOCK_STONE_PLACE, фы.BLOCK_STONE_HIT, фы.BLOCK_STONE_FALL);
+      METAL = new 诶ш(1.0F, 1.5F, фы.BLOCK_METAL_BREAK, фы.BLOCK_METAL_STEP, фы.BLOCK_METAL_PLACE, фы.BLOCK_METAL_HIT, фы.BLOCK_METAL_FALL);
+      GLASS = new 诶ш(1.0F, 1.0F, фы.BLOCK_GLASS_BREAK, фы.BLOCK_GLASS_STEP, фы.BLOCK_GLASS_PLACE, фы.BLOCK_GLASS_HIT, фы.BLOCK_GLASS_FALL);
+      CLOTH = new 诶ш(1.0F, 1.0F, фы.BLOCK_WOOL_BREAK, фы.BLOCK_WOOL_STEP, фы.BLOCK_WOOL_PLACE, фы.BLOCK_WOOL_HIT, фы.BLOCK_WOOL_FALL);
+      SAND = new 诶ш(1.0F, 1.0F, фы.BLOCK_SAND_BREAK, фы.BLOCK_SAND_STEP, фы.BLOCK_SAND_PLACE, фы.BLOCK_SAND_HIT, фы.BLOCK_SAND_FALL);
+      SNOW = new 诶ш(1.0F, 1.0F, фы.BLOCK_SNOW_BREAK, фы.BLOCK_SNOW_STEP, фы.BLOCK_SNOW_PLACE, фы.BLOCK_SNOW_HIT, фы.BLOCK_SNOW_FALL);
+      LADDER = new 诶ш(1.0F, 1.0F, фы.BLOCK_LADDER_BREAK, фы.BLOCK_LADDER_STEP, фы.BLOCK_LADDER_PLACE, фы.BLOCK_LADDER_HIT, фы.BLOCK_LADDER_FALL);
+      ANVIL = new 诶ш(0.3F, 1.0F, фы.BLOCK_ANVIL_BREAK, фы.BLOCK_ANVIL_STEP, фы.BLOCK_ANVIL_PLACE, фы.BLOCK_ANVIL_HIT, фы.BLOCK_ANVIL_FALL);
+      SLIME = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SLIME_BLOCK_BREAK, фы.BLOCK_SLIME_BLOCK_STEP, фы.BLOCK_SLIME_BLOCK_PLACE, фы.BLOCK_SLIME_BLOCK_HIT, фы.BLOCK_SLIME_BLOCK_FALL
+      );
+      HONEY = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_HONEY_BLOCK_BREAK, фы.BLOCK_HONEY_BLOCK_STEP, фы.BLOCK_HONEY_BLOCK_PLACE, фы.BLOCK_HONEY_BLOCK_HIT, фы.BLOCK_HONEY_BLOCK_FALL
+      );
+      WET_GRASS = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_WET_GRASS_BREAK, фы.BLOCK_WET_GRASS_STEP, фы.BLOCK_WET_GRASS_PLACE, фы.BLOCK_WET_GRASS_HIT, фы.BLOCK_WET_GRASS_FALL
+      );
+      CORAL = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_CORAL_BLOCK_BREAK, фы.BLOCK_CORAL_BLOCK_STEP, фы.BLOCK_CORAL_BLOCK_PLACE, фы.BLOCK_CORAL_BLOCK_HIT, фы.BLOCK_CORAL_BLOCK_FALL
+      );
+      BAMBOO = new 诶ш(1.0F, 1.0F, фы.BLOCK_BAMBOO_BREAK, фы.BLOCK_BAMBOO_STEP, фы.BLOCK_BAMBOO_PLACE, фы.BLOCK_BAMBOO_HIT, фы.BLOCK_BAMBOO_FALL);
+      BAMBOO_SAPLING = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_BAMBOO_SAPLING_BREAK, фы.BLOCK_BAMBOO_STEP, фы.BLOCK_BAMBOO_SAPLING_PLACE, фы.BLOCK_BAMBOO_SAPLING_HIT, фы.BLOCK_BAMBOO_FALL
+      );
+      SCAFFOLDING = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SCAFFOLDING_BREAK, фы.BLOCK_SCAFFOLDING_STEP, фы.BLOCK_SCAFFOLDING_PLACE, фы.BLOCK_SCAFFOLDING_HIT, фы.BLOCK_SCAFFOLDING_FALL
+      );
+      SWEET_BERRY_BUSH = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SWEET_BERRY_BUSH_BREAK, фы.BLOCK_GRASS_STEP, фы.BLOCK_SWEET_BERRY_BUSH_PLACE, фы.BLOCK_GRASS_HIT, фы.BLOCK_GRASS_FALL
+      );
+      CROP = new 诶ш(1.0F, 1.0F, фы.BLOCK_CROP_BREAK, фы.BLOCK_GRASS_STEP, фы.ITEM_CROP_PLANT, фы.BLOCK_GRASS_HIT, фы.BLOCK_GRASS_FALL);
+      STEM = new 诶ш(1.0F, 1.0F, фы.BLOCK_WOOD_BREAK, фы.BLOCK_WOOD_STEP, фы.ITEM_CROP_PLANT, фы.BLOCK_WOOD_HIT, фы.BLOCK_WOOD_FALL);
+      VINE = new 诶ш(1.0F, 1.0F, фы.BLOCK_GRASS_BREAK, фы.BLOCK_VINE_STEP, фы.BLOCK_GRASS_PLACE, фы.BLOCK_GRASS_HIT, фы.BLOCK_GRASS_FALL);
+      NETHER_WART = new 诶ш(1.0F, 1.0F, фы.BLOCK_NETHER_WART_BREAK, фы.BLOCK_STONE_STEP, фы.ITEM_NETHER_WART_PLANT, фы.BLOCK_STONE_HIT, фы.BLOCK_STONE_FALL);
+      LANTERN = new 诶ш(1.0F, 1.0F, фы.BLOCK_LANTERN_BREAK, фы.BLOCK_LANTERN_STEP, фы.BLOCK_LANTERN_PLACE, фы.BLOCK_LANTERN_HIT, фы.BLOCK_LANTERN_FALL);
+      HYPHAE = new 诶ш(1.0F, 1.0F, фы.BLOCK_STEM_BREAK, фы.BLOCK_STEM_STEP, фы.BLOCK_STEM_PLACE, фы.BLOCK_STEM_HIT, фы.BLOCK_STEM_FALL);
+      NYLIUM = new 诶ш(1.0F, 1.0F, фы.BLOCK_NYLIUM_BREAK, фы.BLOCK_NYLIUM_STEP, фы.BLOCK_NYLIUM_PLACE, фы.BLOCK_NYLIUM_HIT, фы.BLOCK_NYLIUM_FALL);
+      FUNGUS = new 诶ш(1.0F, 1.0F, фы.BLOCK_FUNGUS_BREAK, фы.BLOCK_FUNGUS_STEP, фы.BLOCK_FUNGUS_PLACE, фы.BLOCK_FUNGUS_HIT, фы.BLOCK_FUNGUS_FALL);
+      ROOT = new 诶ш(1.0F, 1.0F, фы.BLOCK_ROOTS_BREAK, фы.BLOCK_ROOTS_STEP, фы.BLOCK_ROOTS_PLACE, фы.BLOCK_ROOTS_HIT, фы.BLOCK_ROOTS_FALL);
+      SHROOMLIGHT = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SHROOMLIGHT_BREAK, фы.BLOCK_SHROOMLIGHT_STEP, фы.BLOCK_SHROOMLIGHT_PLACE, фы.BLOCK_SHROOMLIGHT_HIT, фы.BLOCK_SHROOMLIGHT_FALL
+      );
+      NETHER_VINE = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_WEEPING_VINES_BREAK,
+         фы.BLOCK_WEEPING_VINES_STEP,
+         фы.BLOCK_WEEPING_VINES_PLACE,
+         фы.BLOCK_WEEPING_VINES_HIT,
+         фы.BLOCK_WEEPING_VINES_FALL
+      );
+      NETHER_VINE_LOWER_PITCH = new 诶ш(
+         1.0F,
+         0.5F,
+         фы.BLOCK_WEEPING_VINES_BREAK,
+         фы.BLOCK_WEEPING_VINES_STEP,
+         фы.BLOCK_WEEPING_VINES_PLACE,
+         фы.BLOCK_WEEPING_VINES_HIT,
+         фы.BLOCK_WEEPING_VINES_FALL
+      );
+      SOUL_SAND = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SOUL_SAND_BREAK, фы.BLOCK_SOUL_SAND_STEP, фы.BLOCK_SOUL_SAND_PLACE, фы.BLOCK_SOUL_SAND_HIT, фы.BLOCK_SOUL_SAND_FALL
+      );
+      SOUL_SOIL = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_SOUL_SOIL_BREAK, фы.BLOCK_SOUL_SOIL_STEP, фы.BLOCK_SOUL_SOIL_PLACE, фы.BLOCK_SOUL_SOIL_HIT, фы.BLOCK_SOUL_SOIL_FALL
+      );
+      BASALT = new 诶ш(1.0F, 1.0F, фы.BLOCK_BASALT_BREAK, фы.BLOCK_BASALT_STEP, фы.BLOCK_BASALT_PLACE, фы.BLOCK_BASALT_HIT, фы.BLOCK_BASALT_FALL);
+      WART = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_WART_BLOCK_BREAK, фы.BLOCK_WART_BLOCK_STEP, фы.BLOCK_WART_BLOCK_PLACE, фы.BLOCK_WART_BLOCK_HIT, фы.BLOCK_WART_BLOCK_FALL
+      );
+      NETHERRACK = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_NETHERRACK_BREAK, фы.BLOCK_NETHERRACK_STEP, фы.BLOCK_NETHERRACK_PLACE, фы.BLOCK_NETHERRACK_HIT, фы.BLOCK_NETHERRACK_FALL
+      );
+      NETHER_BRICK = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_NETHER_BRICKS_BREAK,
+         фы.BLOCK_NETHER_BRICKS_STEP,
+         фы.BLOCK_NETHER_BRICKS_PLACE,
+         фы.BLOCK_NETHER_BRICKS_HIT,
+         фы.BLOCK_NETHER_BRICKS_FALL
+      );
+      NETHER_SPROUT = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_NETHER_SPROUT_BREAK,
+         фы.BLOCK_NETHER_SPROUT_STEP,
+         фы.BLOCK_NETHER_SPROUT_PLACE,
+         фы.BLOCK_NETHER_SPROUT_HIT,
+         фы.BLOCK_NETHER_SPROUT_FALL
+      );
+      NETHER_ORE = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_NETHER_ORE_BREAK, фы.BLOCK_NETHER_ORE_STEP, фы.BLOCK_NETHER_ORE_PLACE, фы.BLOCK_NETHER_ORE_HIT, фы.BLOCK_NETHER_ORE_FALL
+      );
+      BONE = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_BONE_BLOCK_BREAK, фы.BLOCK_BONE_BLOCK_STEP, фы.BLOCK_BONE_BLOCK_PLACE, фы.BLOCK_BONE_BLOCK_HIT, фы.BLOCK_BONE_BLOCK_FALL
+      );
+      NETHERITE = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_NETHERITE_BLOCK_BREAK,
+         фы.BLOCK_NETHERITE_BLOCK_STEP,
+         фы.BLOCK_NETHERITE_BLOCK_PLACE,
+         фы.BLOCK_NETHERITE_BLOCK_HIT,
+         фы.BLOCK_NETHERITE_BLOCK_FALL
+      );
+      ANCIENT_DEBRIS = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_ANCIENT_DEBRIS_BREAK,
+         фы.BLOCK_ANCIENT_DEBRIS_STEP,
+         фы.BLOCK_ANCIENT_DEBRIS_PLACE,
+         фы.BLOCK_ANCIENT_DEBRIS_HIT,
+         фы.BLOCK_ANCIENT_DEBRIS_FALL
+      );
+      LODESTONE = new 诶ш(
+         1.0F, 1.0F, фы.BLOCK_LODESTONE_BREAK, фы.BLOCK_LODESTONE_STEP, фы.BLOCK_LODESTONE_PLACE, фы.BLOCK_LODESTONE_HIT, фы.BLOCK_LODESTONE_FALL
+      );
+      CHAIN = new 诶ш(1.0F, 1.0F, фы.BLOCK_CHAIN_BREAK, фы.BLOCK_CHAIN_STEP, фы.BLOCK_CHAIN_PLACE, фы.BLOCK_CHAIN_HIT, фы.BLOCK_CHAIN_FALL);
+      NETHER_GOLD = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_NETHER_GOLD_ORE_BREAK,
+         фы.BLOCK_NETHER_GOLD_ORE_STEP,
+         фы.BLOCK_NETHER_GOLD_ORE_PLACE,
+         фы.BLOCK_NETHER_GOLD_ORE_HIT,
+         фы.BLOCK_NETHER_GOLD_ORE_FALL
+      );
+      GILDED_BLACKSTONE = new 诶ш(
+         1.0F,
+         1.0F,
+         фы.BLOCK_GILDED_BLACKSTONE_BREAK,
+         фы.BLOCK_GILDED_BLACKSTONE_STEP,
+         фы.BLOCK_GILDED_BLACKSTONE_PLACE,
+         фы.BLOCK_GILDED_BLACKSTONE_HIT,
+         фы.BLOCK_GILDED_BLACKSTONE_FALL
+      );
+   }
+}

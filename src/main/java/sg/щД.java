@@ -1,0 +1,37 @@
+package sg;
+
+import java.util.function.Function;
+
+public final class щД implements Function {
+   ЪЕ BEES_0002_PLACEMENT;
+   ЪЕ BEES_002_PLACEMENT;
+   ЪЕ BEES_005_PLACEMENT;
+   ч9 FIRE_PLACEMENT;
+   ч9 FLOWER_TALL_GRASS_PLACEMENT;
+   ч9 KELP_PLACEMENT;
+   ч9 BAMBOO_PLACEMENT;
+   ч9 HEIGHTMAP_SPREAD_DOUBLE_PLACEMENT;
+   ч9 NETHER_SPRING_ORE_PLACEMENT;
+   ч9 SPRING_PLACEMENT;
+   ч9 VEGETATION_PLACEMENT;
+   ч9 HEIGHTMAP_PLACEMENT;
+   ч9 PATCH_PLACEMENT;
+   ч9 SEAGRASS_DISK_PLACEMENT;
+
+   public static void чТ() {
+      BEES_0002_PLACEMENT = new ЪЕ(0.002F);
+      BEES_002_PLACEMENT = new ЪЕ(0.02F);
+      BEES_005_PLACEMENT = new ЪЕ(0.05F);
+      FIRE_PLACEMENT = ыу.FIRE.configure(new аэ(10));
+      FLOWER_TALL_GRASS_PLACEMENT = ыу.field_242904_h.configure(ЙO.NO_PLACEMENT_CONFIG);
+      KELP_PLACEMENT = ыу.TOP_SOLID_HEIGHTMAP.configure(ЙO.NO_PLACEMENT_CONFIG);
+      BAMBOO_PLACEMENT = ыу.field_242906_k.configure(ЙO.NO_PLACEMENT_CONFIG);
+      HEIGHTMAP_SPREAD_DOUBLE_PLACEMENT = ыу.field_242905_i.configure(ЙO.NO_PLACEMENT_CONFIG);
+      NETHER_SPRING_ORE_PLACEMENT = ыу.field_242907_l.configure(new ач(10, 20, 128));
+      SPRING_PLACEMENT = ыу.field_242907_l.configure(new ач(4, 8, 128));
+      VEGETATION_PLACEMENT = ыу.field_242911_p.configure(45.field_236556_b_);
+      HEIGHTMAP_PLACEMENT = (ч9)FLOWER_TALL_GRASS_PLACEMENT.func_242728_a();
+      PATCH_PLACEMENT = (ч9)HEIGHTMAP_SPREAD_DOUBLE_PLACEMENT.func_242728_a();
+      SEAGRASS_DISK_PLACEMENT = (ч9)KELP_PLACEMENT.func_242728_a();
+   }
+}

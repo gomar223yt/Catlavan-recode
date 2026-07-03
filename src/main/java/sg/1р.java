@@ -1,0 +1,128 @@
+package sg;
+
+import java.util.Locale;
+import java.util.function.Supplier;
+
+public interface 1р extends Supplier {
+   1р MSCORRIDOR;
+   1р MSCROSSING;
+   1р MSROOM;
+   1р MSSTAIRS;
+   1р NEBCR;
+   1р NEBEF;
+   1р NEBS;
+   1р NECCS;
+   1р NECTB;
+   1р NECE;
+   1р NESCSC;
+   1р NESCLT;
+   1р NESC;
+   1р NESCRT;
+   1р NECSR;
+   1р NEMT;
+   1р NERC;
+   1р NESR;
+   1р NESTART;
+   1р SHCC;
+   1р SHFC;
+   1р SH5C;
+   1р SHLT;
+   1р SHLI;
+   1р SHPR;
+   1р SHPH;
+   1р SHRT;
+   1р SHRC;
+   1р SHSD;
+   1р SHSTART;
+   1р SHS;
+   1р SHSSD;
+   1р TEJP;
+   1р ORP;
+   1р IGLU;
+   1р RUINED_PORTAL;
+   1р TESH;
+   1р TEDP;
+   1р OMB;
+   1р OMCR;
+   1р OMDXR;
+   1р OMDXYR;
+   1р OMDYR;
+   1р OMDYZR;
+   1р OMDZR;
+   1р OMENTRY;
+   1р OMPENTHOUSE;
+   1р OMSIMPLE;
+   1р OMSIMPLET;
+   1р OMWR;
+   1р ECP;
+   1р WMP;
+   1р BTP;
+   1р SHIPWRECK;
+   1р NETHER_FOSSIL;
+   1р field_242786_ad;
+
+   ыц load(ЗД var1, ЛЛ var2);
+
+   static 1р register(1р var0, String var1) {
+      return (1р)2У.register(2У.STRUCTURE_PIECE, var1.toLowerCase(Locale.ROOT), var0);
+   }
+
+   static void жЦ() {
+      MSCORRIDOR = register(я3::new, "MSCorridor");
+      MSCROSSING = register(Ул::new, "MSCrossing");
+      MSROOM = register(西ь::new, "MSRoom");
+      MSSTAIRS = register(6::new, "MSStairs");
+      NEBCR = register(цТ::new, "NeBCr");
+      NEBEF = register(Г西::new, "NeBEF");
+      NEBS = register(Жц::new, "NeBS");
+      NECCS = register(ып::new, "NeCCS");
+      NECTB = register(гР::new, "NeCTB");
+      NECE = register(lо::new, "NeCE");
+      NESCSC = register(Ш8::new, "NeSCSC");
+      NESCLT = register(р3::new, "NeSCLT");
+      NESC = register(еЛ::new, "NeSC");
+      NESCRT = register(ЙЙ::new, "NeSCRT");
+      NECSR = register(э6::new, "NeCSR");
+      NEMT = register(Еб::new, "NeMT");
+      NERC = register(КЛ::new, "NeRC");
+      NESR = register(ьВ::new, "NeSR");
+      NESTART = register(Пl::new, "NeStart");
+      SHCC = register(ж_::new, "SHCC");
+      SHFC = register(ие::new, "SHFC");
+      SH5C = register(ЫЕ::new, "SH5C");
+      SHLT = register(И8::new, "SHLT");
+      SHLI = register(Бч::new, "SHLi");
+      SHPR = register(Эш::new, "SHPR");
+      SHPH = register(З1::new, "SHPH");
+      SHRT = register(诶Э::new, "SHRT");
+      SHRC = register(2Щ::new, "SHRC");
+      SHSD = register(ЫИ::new, "SHSD");
+      SHSTART = register(эк::new, "SHStart");
+      SHS = register(8Ш::new, "SHS");
+      SHSSD = register(чЪ::new, "SHSSD");
+      TEJP = register(зИ::new, "TeJP");
+      ORP = register(Р0::new, "ORP");
+      IGLU = register(С弟::new, "Iglu");
+      RUINED_PORTAL = register(хО::new, "RUPO");
+      TESH = register(ыт::new, "TeSH");
+      TEDP = register(жО::new, "TeDP");
+      OMB = register(лЧ::new, "OMB");
+      OMCR = register(ЯЛ::new, "OMCR");
+      OMDXR = register(Э0::new, "OMDXR");
+      OMDXYR = register(3Й::new, "OMDXYR");
+      OMDYR = register(Шн::new, "OMDYR");
+      OMDYZR = register(гБ::new, "OMDYZR");
+      OMDZR = register(ьЖ::new, "OMDZR");
+      OMENTRY = register(яГ::new, "OMEntry");
+      OMPENTHOUSE = register(7ы::new, "OMPenthouse");
+      OMSIMPLE = register(бш::new, "OMSimple");
+      OMSIMPLET = register(_ф::new, "OMSimpleT");
+      OMWR = register(гй::new, "OMWR");
+      ECP = register(Пм::new, "ECP");
+      WMP = register(_Л::new, "WMP");
+      BTP = register(бТ::new, "BTP");
+      SHIPWRECK = register(сТ::new, "Shipwreck");
+      NETHER_FOSSIL = register(вР::new, "NeFos");
+      field_242786_ad = register(Фд::new, "jigsaw");
+   }
+}

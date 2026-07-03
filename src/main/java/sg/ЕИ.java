@@ -1,0 +1,233 @@
+package sg;
+
+public class ЕИ extends Г4 implements Ж弟 {
+   4ч stateContainer;
+   static ОП HORIZONTAL_FACING;
+   static ЦА FACE;
+   static 9Ы SHAPE_FLOOR_EAST_WEST;
+   static 9Ы SHAPE_FLOOR_NORTH_SOUTH;
+   static 9Ы SHAPE_WALL_NORTH;
+   static 9Ы SHAPE_WALL_SOUTH;
+   static 9Ы SHAPE_WALL_EAST;
+   static 9Ы SHAPE_WALL_WEST;
+   static 9Ы SHAPE_CEILING_EAST_OR_WEST;
+   static 9Ы SHAPE_CEILING_NORTH_OR_SOUTH;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_LEG_1;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_LEG_2;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_HOLDER_1;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_HOLDER_2;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_FLOOR_NORTH_SOUTH_COMBINED;
+   9Ы SHAPE_FLOOR_EAST_WEST_LEG_1;
+   9Ы SHAPE_FLOOR_EAST_WEST_LEG_2;
+   9Ы SHAPE_FLOOR_EAST_WEST_HOLDER_1;
+   9Ы SHAPE_FLOOR_EAST_WEST_HOLDER_2;
+   9Ы SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_FLOOR_EAST_WEST_COMBINED;
+   9Ы SHAPE_WALL_SOUTH_LEG_1;
+   9Ы SHAPE_WALL_SOUTH_LEG_2;
+   9Ы SHAPE_WALL_SOUTH_HOLDER_1;
+   9Ы SHAPE_WALL_SOUTH_HOLDER_2;
+   9Ы SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_WALL_SOUTH_COMBINED;
+   9Ы SHAPE_WALL_NORTH_LEG_1;
+   9Ы SHAPE_WALL_NORTH_LEG_2;
+   9Ы SHAPE_WALL_NORTH_HOLDER_1;
+   9Ы SHAPE_WALL_NORTH_HOLDER_2;
+   9Ы SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_WALL_NORTH_COMBINED;
+   9Ы SHAPE_WALL_WEST_LEG_1;
+   9Ы SHAPE_WALL_WEST_LEG_2;
+   9Ы SHAPE_WALL_WEST_HOLDER_1;
+   9Ы SHAPE_WALL_WEST_HOLDER_2;
+   9Ы SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_WALL_WEST_COMBINED;
+   9Ы SHAPE_WALL_EAST_LEG_1;
+   9Ы SHAPE_WALL_EAST_LEG_2;
+   9Ы SHAPE_WALL_EAST_HOLDER_1;
+   9Ы SHAPE_WALL_EAST_HOLDER_2;
+   9Ы SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_WALL_EAST_COMBINED;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_LEG_1;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_LEG_2;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_1;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_2;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_CEILING_NORTH_OR_SOUTH_COMBINED;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_LEG_1;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_LEG_2;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_HOLDER_1;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_HOLDER_2;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_1;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_2;
+   9Ы SHAPE_CEILING_EAST_OR_WEST_COMBINED;
+   щЖ CONTAINER_NAME;
+
+   protected ЕИ(щя$ф var1) {
+      super(var1);
+      this.setDefaultState((йщ)((йщ)((йщ)this.stateContainer.getBaseState()).with(HORIZONTAL_FACING, 弟l.NORTH)).with(FACE, фл.WALL));
+   }
+
+   @Override
+   public _8 onBlockActivated(йщ var1, Вг var2, цМ var3, М3 var4, ф var5, 8衣 var6) {
+      if (var2.isRemote) {
+         return _8.SUCCESS;
+      } else {
+         var4.openContainer(var1.getContainer(var2, var3));
+         var4.addStat(Oс.INTERACT_WITH_GRINDSTONE);
+         return _8.CONSUME;
+      }
+   }
+
+   private 9Ы getShapeFromState(йщ var1) {
+      弟l var2 = (弟l)var1.get(HORIZONTAL_FACING);
+      switch (衣5.$SwitchMap$net$minecraft$state$properties$AttachFace[((фл)var1.get(FACE)).ordinal()]) {
+         case 1:
+            if (var2 != 弟l.NORTH && var2 != 弟l.SOUTH) {
+               return SHAPE_FLOOR_EAST_WEST;
+            }
+
+            return SHAPE_FLOOR_NORTH_SOUTH;
+         case 2:
+            if (var2 == 弟l.NORTH) {
+               return SHAPE_WALL_NORTH;
+            } else if (var2 == 弟l.SOUTH) {
+               return SHAPE_WALL_SOUTH;
+            } else {
+               if (var2 == 弟l.EAST) {
+                  return SHAPE_WALL_EAST;
+               }
+
+               return SHAPE_WALL_WEST;
+            }
+         case 3:
+            if (var2 != 弟l.NORTH && var2 != 弟l.SOUTH) {
+               return SHAPE_CEILING_EAST_OR_WEST;
+            }
+
+            return SHAPE_CEILING_NORTH_OR_SOUTH;
+         default:
+            return SHAPE_FLOOR_EAST_WEST;
+      }
+   }
+
+   @Override
+   public йщ mirror(йщ var1, СЮ var2) {
+      return var1.rotate(var2.toRotation((弟l)var1.get(HORIZONTAL_FACING)));
+   }
+
+   @Override
+   public 9Ы getShape(йщ var1, O0 var2, цМ var3, 弟н var4) {
+      return this.getShapeFromState(var1);
+   }
+
+   public static void эВ() {
+      SHAPE_FLOOR_NORTH_SOUTH_LEG_1 = Лм.makeCuboidShape(2.0, 0.0, 6.0, 4.0, 7.0, 10.0);
+      SHAPE_FLOOR_NORTH_SOUTH_LEG_2 = Лм.makeCuboidShape(12.0, 0.0, 6.0, 14.0, 7.0, 10.0);
+      SHAPE_FLOOR_NORTH_SOUTH_HOLDER_1 = Лм.makeCuboidShape(2.0, 7.0, 5.0, 4.0, 13.0, 11.0);
+      SHAPE_FLOOR_NORTH_SOUTH_HOLDER_2 = Лм.makeCuboidShape(12.0, 7.0, 5.0, 14.0, 13.0, 11.0);
+      SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_FLOOR_NORTH_SOUTH_LEG_1, SHAPE_FLOOR_NORTH_SOUTH_HOLDER_1);
+      SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_FLOOR_NORTH_SOUTH_LEG_2, SHAPE_FLOOR_NORTH_SOUTH_HOLDER_2);
+      SHAPE_FLOOR_NORTH_SOUTH_COMBINED = OЯ.or(SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_1, SHAPE_FLOOR_NORTH_SOUTH_LEG_HOLDER_COMBINED_2);
+      SHAPE_FLOOR_NORTH_SOUTH = OЯ.or(SHAPE_FLOOR_NORTH_SOUTH_COMBINED, Лм.makeCuboidShape(4.0, 4.0, 2.0, 12.0, 16.0, 14.0));
+      SHAPE_FLOOR_EAST_WEST_LEG_1 = Лм.makeCuboidShape(6.0, 0.0, 2.0, 10.0, 7.0, 4.0);
+      SHAPE_FLOOR_EAST_WEST_LEG_2 = Лм.makeCuboidShape(6.0, 0.0, 12.0, 10.0, 7.0, 14.0);
+      SHAPE_FLOOR_EAST_WEST_HOLDER_1 = Лм.makeCuboidShape(5.0, 7.0, 2.0, 11.0, 13.0, 4.0);
+      SHAPE_FLOOR_EAST_WEST_HOLDER_2 = Лм.makeCuboidShape(5.0, 7.0, 12.0, 11.0, 13.0, 14.0);
+      SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_FLOOR_EAST_WEST_LEG_1, SHAPE_FLOOR_EAST_WEST_HOLDER_1);
+      SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_FLOOR_EAST_WEST_LEG_2, SHAPE_FLOOR_EAST_WEST_HOLDER_2);
+      SHAPE_FLOOR_EAST_WEST_COMBINED = OЯ.or(SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_1, SHAPE_FLOOR_EAST_WEST_LEG_HOLDER_COMBINED_2);
+      SHAPE_FLOOR_EAST_WEST = OЯ.or(SHAPE_FLOOR_EAST_WEST_COMBINED, Лм.makeCuboidShape(2.0, 4.0, 4.0, 14.0, 16.0, 12.0));
+      SHAPE_WALL_SOUTH_LEG_1 = Лм.makeCuboidShape(2.0, 6.0, 0.0, 4.0, 10.0, 7.0);
+      SHAPE_WALL_SOUTH_LEG_2 = Лм.makeCuboidShape(12.0, 6.0, 0.0, 14.0, 10.0, 7.0);
+      SHAPE_WALL_SOUTH_HOLDER_1 = Лм.makeCuboidShape(2.0, 5.0, 7.0, 4.0, 11.0, 13.0);
+      SHAPE_WALL_SOUTH_HOLDER_2 = Лм.makeCuboidShape(12.0, 5.0, 7.0, 14.0, 11.0, 13.0);
+      SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_WALL_SOUTH_LEG_1, SHAPE_WALL_SOUTH_HOLDER_1);
+      SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_WALL_SOUTH_LEG_2, SHAPE_WALL_SOUTH_HOLDER_2);
+      SHAPE_WALL_SOUTH_COMBINED = OЯ.or(SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_1, SHAPE_WALL_SOUTH_LEG_HOLDER_COMBINED_2);
+      SHAPE_WALL_SOUTH = OЯ.or(SHAPE_WALL_SOUTH_COMBINED, Лм.makeCuboidShape(4.0, 2.0, 4.0, 12.0, 14.0, 16.0));
+      SHAPE_WALL_NORTH_LEG_1 = Лм.makeCuboidShape(2.0, 6.0, 7.0, 4.0, 10.0, 16.0);
+      SHAPE_WALL_NORTH_LEG_2 = Лм.makeCuboidShape(12.0, 6.0, 7.0, 14.0, 10.0, 16.0);
+      SHAPE_WALL_NORTH_HOLDER_1 = Лм.makeCuboidShape(2.0, 5.0, 3.0, 4.0, 11.0, 9.0);
+      SHAPE_WALL_NORTH_HOLDER_2 = Лм.makeCuboidShape(12.0, 5.0, 3.0, 14.0, 11.0, 9.0);
+      SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_WALL_NORTH_LEG_1, SHAPE_WALL_NORTH_HOLDER_1);
+      SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_WALL_NORTH_LEG_2, SHAPE_WALL_NORTH_HOLDER_2);
+      SHAPE_WALL_NORTH_COMBINED = OЯ.or(SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_1, SHAPE_WALL_NORTH_LEG_HOLDER_COMBINED_2);
+      SHAPE_WALL_NORTH = OЯ.or(SHAPE_WALL_NORTH_COMBINED, Лм.makeCuboidShape(4.0, 2.0, 0.0, 12.0, 14.0, 12.0));
+      SHAPE_WALL_WEST_LEG_1 = Лм.makeCuboidShape(7.0, 6.0, 2.0, 16.0, 10.0, 4.0);
+      SHAPE_WALL_WEST_LEG_2 = Лм.makeCuboidShape(7.0, 6.0, 12.0, 16.0, 10.0, 14.0);
+      SHAPE_WALL_WEST_HOLDER_1 = Лм.makeCuboidShape(3.0, 5.0, 2.0, 9.0, 11.0, 4.0);
+      SHAPE_WALL_WEST_HOLDER_2 = Лм.makeCuboidShape(3.0, 5.0, 12.0, 9.0, 11.0, 14.0);
+      SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_WALL_WEST_LEG_1, SHAPE_WALL_WEST_HOLDER_1);
+      SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_WALL_WEST_LEG_2, SHAPE_WALL_WEST_HOLDER_2);
+      SHAPE_WALL_WEST_COMBINED = OЯ.or(SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_1, SHAPE_WALL_WEST_LEG_HOLDER_COMBINED_2);
+      SHAPE_WALL_WEST = OЯ.or(SHAPE_WALL_WEST_COMBINED, Лм.makeCuboidShape(0.0, 2.0, 4.0, 12.0, 14.0, 12.0));
+      SHAPE_WALL_EAST_LEG_1 = Лм.makeCuboidShape(0.0, 6.0, 2.0, 9.0, 10.0, 4.0);
+      SHAPE_WALL_EAST_LEG_2 = Лм.makeCuboidShape(0.0, 6.0, 12.0, 9.0, 10.0, 14.0);
+      SHAPE_WALL_EAST_HOLDER_1 = Лм.makeCuboidShape(7.0, 5.0, 2.0, 13.0, 11.0, 4.0);
+      SHAPE_WALL_EAST_HOLDER_2 = Лм.makeCuboidShape(7.0, 5.0, 12.0, 13.0, 11.0, 14.0);
+      SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_WALL_EAST_LEG_1, SHAPE_WALL_EAST_HOLDER_1);
+      SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_WALL_EAST_LEG_2, SHAPE_WALL_EAST_HOLDER_2);
+      SHAPE_WALL_EAST_COMBINED = OЯ.or(SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_1, SHAPE_WALL_EAST_LEG_HOLDER_COMBINED_2);
+      SHAPE_WALL_EAST = OЯ.or(SHAPE_WALL_EAST_COMBINED, Лм.makeCuboidShape(4.0, 2.0, 4.0, 16.0, 14.0, 12.0));
+      SHAPE_CEILING_NORTH_OR_SOUTH_LEG_1 = Лм.makeCuboidShape(2.0, 9.0, 6.0, 4.0, 16.0, 10.0);
+      SHAPE_CEILING_NORTH_OR_SOUTH_LEG_2 = Лм.makeCuboidShape(12.0, 9.0, 6.0, 14.0, 16.0, 10.0);
+      SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_1 = Лм.makeCuboidShape(2.0, 3.0, 5.0, 4.0, 9.0, 11.0);
+      SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_2 = Лм.makeCuboidShape(12.0, 3.0, 5.0, 14.0, 9.0, 11.0);
+      SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_CEILING_NORTH_OR_SOUTH_LEG_1, SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_1);
+      SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_CEILING_NORTH_OR_SOUTH_LEG_2, SHAPE_CEILING_NORTH_OR_SOUTH_HOLDER_2);
+      SHAPE_CEILING_NORTH_OR_SOUTH_COMBINED = OЯ.or(SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_1, SHAPE_CEILING_NORTH_OR_SOUTH_LEG_HOLDER_COMBINED_2);
+      SHAPE_CEILING_NORTH_OR_SOUTH = OЯ.or(SHAPE_CEILING_NORTH_OR_SOUTH_COMBINED, Лм.makeCuboidShape(4.0, 0.0, 2.0, 12.0, 12.0, 14.0));
+      SHAPE_CEILING_EAST_OR_WEST_LEG_1 = Лм.makeCuboidShape(6.0, 9.0, 2.0, 10.0, 16.0, 4.0);
+      SHAPE_CEILING_EAST_OR_WEST_LEG_2 = Лм.makeCuboidShape(6.0, 9.0, 12.0, 10.0, 16.0, 14.0);
+      SHAPE_CEILING_EAST_OR_WEST_HOLDER_1 = Лм.makeCuboidShape(5.0, 3.0, 2.0, 11.0, 9.0, 4.0);
+      SHAPE_CEILING_EAST_OR_WEST_HOLDER_2 = Лм.makeCuboidShape(5.0, 3.0, 12.0, 11.0, 9.0, 14.0);
+      SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_1 = OЯ.or(SHAPE_CEILING_EAST_OR_WEST_LEG_1, SHAPE_CEILING_EAST_OR_WEST_HOLDER_1);
+      SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_2 = OЯ.or(SHAPE_CEILING_EAST_OR_WEST_LEG_2, SHAPE_CEILING_EAST_OR_WEST_HOLDER_2);
+      SHAPE_CEILING_EAST_OR_WEST_COMBINED = OЯ.or(SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_1, SHAPE_CEILING_EAST_OR_WEST_LEG_HOLDER_COMBINED_2);
+      SHAPE_CEILING_EAST_OR_WEST = OЯ.or(SHAPE_CEILING_EAST_OR_WEST_COMBINED, Лм.makeCuboidShape(2.0, 0.0, 4.0, 14.0, 12.0, 12.0));
+      CONTAINER_NAME = new йа("container.grindstone_title");
+   }
+
+   @Override
+   public ЪН getRenderType(йщ var1) {
+      return ЪН.MODEL;
+   }
+
+   @Override
+   protected void fillStateContainer(4ч$ф var1) {
+      var1.add(HORIZONTAL_FACING, FACE);
+   }
+
+   @Override
+   public йщ rotate(йщ var1, Х9 var2) {
+      return (йщ)var1.with(HORIZONTAL_FACING, var2.rotate((弟l)var1.get(HORIZONTAL_FACING)));
+   }
+
+   @Override
+   public Л4 getContainer(йщ var1, Вг var2, цМ var3) {
+      return new Лш((var2x, var3x, var4) -> new юИ(var2x, var3x, бС.of(var2, var3)), CONTAINER_NAME);
+   }
+
+   @Override
+   public boolean allowsMovement(йщ var1, O0 var2, цМ var3, Бо var4) {
+      return false;
+   }
+
+   @Override
+   public 9Ы getCollisionShape(йщ var1, O0 var2, цМ var3, 弟н var4) {
+      return this.getShapeFromState(var1);
+   }
+
+   @Override
+   public boolean isValidPosition(йщ var1, да var2, цМ var3) {
+      return true;
+   }
+}
